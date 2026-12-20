@@ -310,24 +310,3 @@ Testing checklist:
 
 ### 5. Middleware Request Logs
 ![Middleware Logs](screenshots/middleware-logs.png)
-
-
-## 11. Future Improvements
-
-- JWT authentication.
-- User-specific reservations.
-- Pagination and search.
-- API permissions.
-- Automated unit and integration tests.
-- PostgreSQL database support.
-
-## 12. Author
-
-**Rahul Kumar Sahu**
-
-GitHub: YOUR_GITHUB_PROFILE_URL
-
----
-
-**Project:** EventHub – Django REST API  
-**Status:** Development / Assignment Project
